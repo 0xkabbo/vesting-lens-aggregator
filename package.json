@@ -1,0 +1,8 @@
+{
+  "name": "vesting-lens-aggregator",
+  "version": "1.0.0",
+  "description": "Aggregate data provider for vesting factory",
+  "dependencies": {
+    "hardhat": "^2.19.0"
+  }
+}
